@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f6f0">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Help with food logging, barcode searches, Apple Health, weight trends and backups in Fuelmark for iPhone.">
+<title>iPhone support · Fuelmark</title>
+<style>
+:root{--canvas:#f5f6f0;--pine:#123f35;--ink:#102620;--soft:#4b645a;--line:#d3ded5;--lime:#c8f368;--round:ui-rounded,'SF Pro Rounded','Avenir Next',system-ui,sans-serif;color:var(--ink);background:var(--canvas);font:100%/1.58 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,ol,ul{margin:0}
+body{padding:0 max(1.1rem,env(safe-area-inset-left)) max(1.2rem,env(safe-area-inset-bottom)) max(1.1rem,env(safe-area-inset-right));overflow-wrap:anywhere}
+header,main,footer{max-width:66rem;margin-inline:auto}
+a{color:var(--pine);font-weight:640;text-decoration-thickness:.08em;text-underline-offset:.19em}
+a:hover{text-decoration-thickness:.15em}
+:focus-visible{outline:3px solid #0c7062;outline-offset:4px;border-radius:.28rem}
+.skip{position:absolute;left:1rem;top:-9rem;padding:.8rem;background:white;z-index:2}
+.skip:focus{top:1rem}
+header,footer,nav,.brand{display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:1.45rem 0}
+nav{gap:clamp(.85rem,2.5vw,2rem)}
+nav a,.brand{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+nav a:hover,nav [aria-current]{text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:2px}
+.brand{gap:.5rem;font:820 clamp(1.5rem,3.8vw,1.9rem)/1 var(--round);letter-spacing:-.04em}
+.brand svg{width:1.27em;height:1.27em}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--pine);color:white;border-radius:clamp(1.35rem,3vw,2.25rem);padding:clamp(1.65rem,5vw,3.5rem)}
+.eyebrow{color:var(--lime);font-weight:680;font-size:.875rem;letter-spacing:.055em}
+h1,h2,h3,summary{font-family:var(--round);line-height:1.18;text-wrap:balance}
+h1{font-size:clamp(2.35rem,6vw,4.15rem);font-weight:780;letter-spacing:-.045em;margin:.55rem 0 .8rem;line-height:1.06}
+.hero p:last-child{color:#e5f0eb;max-width:48ch;font-size:clamp(1.02rem,1.95vw,1.18rem)}
+.motif{position:absolute;z-index:-1;color:var(--lime);width:min(26%,15rem);top:50%;right:1.75rem;transform:translateY(-50%)}
+.hero div{max-width:68%}
+.grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(17rem,1fr);gap:clamp(1.5rem,5vw,4rem);margin:clamp(1.8rem,4vw,3rem) 0 3rem;align-items:start}
+h2{font-size:clamp(1.45rem,3vw,1.85rem);letter-spacing:-.028em}
+h3{font-size:1.15rem;letter-spacing:-.01em}
+section+section{margin-top:2.05rem}
+h2+p,h3+p,p+p,ol,ul,details>p{margin-top:.75rem}
+article p,article li,aside p{color:#304b41}
+strong{color:var(--ink);font-weight:670}
+ol,ul{padding-inline-start:1.45rem}
+li+li{margin-top:.6rem}
+li::marker{font-weight:750;color:var(--pine)}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{margin-top:.45rem}
+summary{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;cursor:pointer;font-size:1.095rem;font-weight:670;list-style:none;line-height:1.42;padding:1.05rem 0}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:500 1.55rem/1 var(--round);color:var(--pine)}
+details[open] summary::after{content:"−"}
+details[open]{padding-bottom:1.15rem}
+details[open] summary{padding-bottom:.1rem}
+aside{border-radius:1.55rem;background:white;padding:clamp(1.3rem,3vw,1.75rem)}
+aside h2{font-size:1.42rem}
+aside p{font-size:.98rem}
+.mail{display:inline-flex;align-items:center;gap:.55rem;background:var(--lime);padding:.76rem 1.2rem;border-radius:3rem;text-decoration:none;margin-top:1.1rem}
+.mail:hover{background:#b2ea45}
+.mail svg{flex:none}
+
+.rule{margin-top:1.4rem;padding-top:1.3rem;border-top:1px solid var(--line)}
+.note{font-size:.94rem;color:var(--soft)}
+footer{color:var(--soft);font-size:.92rem;border-top:1px solid var(--line);gap:.7rem}
+footer a{min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:55rem){.hero div{max-width:72%}.grid{grid-template-columns:1fr}aside{max-width:42rem}}
+@media(max-width:40rem){header{gap:.3rem;padding:.95rem 0}nav{font-size:.94rem}.hero div{max-width:none}.motif{display:none}footer{align-items:flex-start;flex-direction:column;gap:.4rem}}
+@media print{header,footer{padding:.4rem 0}nav,.motif,.mail{display:none}.hero{padding:1rem 0}.hero,.hero p,.hero p:last-child{color:black;background:white}.hero div{max-width:none}.grid{display:block}aside{margin-top:1rem;border:1px solid #ccc}h2,summary{break-after:avoid}a{color:black}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="brand" href="./index.html" aria-label="Fuelmark support">
+<svg aria-hidden="true" viewBox="0 0 100 100" fill="currentColor"><path d="M81.95 52.17A35 35 0 1 1 46.39 19" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="round"/><path d="M53 44Q54 8 96 6Q94 42 53 44M32 44Q52 44 53 65Q32 65 32 44"/></svg>Fuelmark
+</a>
+<nav aria-label="Main"><a href="./index.html" aria-current="page">Support</a><a href="./privacy.html">Privacy</a></nav>
+</header>
+<main id="main">
+<div class="hero">
+<svg class="motif" aria-hidden="true" viewBox="0 0 100 100" fill="currentColor"><path d="M81.95 52.17A35 35 0 1 1 46.39 19" fill="none" stroke="#356359" stroke-width="10" stroke-linecap="round"/><path d="M81.95 52.17A35 35 0 0 1 23 79.5" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round"/><path d="M53 44Q54 8 96 6Q94 42 53 44" fill="#c8f368"/><path d="M32 44Q52 44 53 65Q32 65 32 44" fill="#5ed6bd"/></svg>
+<div><p class="eyebrow">FUELMARK FOR IPHONE</p><h1>How can we help?</h1><p>Find a food, check an activity reading or move your diary to a new phone.</p></div>
+</div>
+<div class="grid">
+<article>
+<section>
+<h2>Log your first meal</h2>
+<ol>
+<li>Open <strong>Diary</strong>. Check the date, then tap <strong>+</strong> beside the meal.</li>
+<li>Type a food name and choose a result. The UK food list works offline. For a packaged item, you can also choose <strong>Scan</strong> or <strong>New food</strong>.</li>
+<li>Check the units, enter the portion you ate and tap the button to add it to your meal. Tap any entry in the diary to edit or delete it.</li>
+</ol>
+</section>
+<section>
+<h2>Common questions</h2>
+<details><summary>How do I set my own goals?</summary>
+<p>Open <strong>Settings</strong> in Fuelmark and tap <strong>Edit</strong> beside <strong>Daily goals</strong>. The starting figures are examples. Goals apply across the diary, including earlier days. Workouts are tracked separately and won’t increase your food goal.</p>
+</details>
+<details><summary>Why can’t I find a barcode?</summary>
+<p>In <strong>Scan</strong>, hold the barcode in view or enter its 8, 12, 13 or 14 digits. Then tap <strong>Look up barcode</strong>. Fuelmark checks recent foods and favourites first. If there’s no match, the app sends the barcode to Open Food Facts over the internet. <a href="./privacy.html#search">Learn about online lookups</a>.</p>
+<p>If the product is missing or its nutrition details are incomplete, use <strong>New food</strong> and enter the values from the label. You can use this option without camera access.</p>
+</details>
+<details><summary>Why do the calories look different from the pack?</summary>
+<p>Check whether the label is per serving, per 100 g or per 100 ml. Choose the entry that matches how you weighed the food, for example dry or cooked. Suggested portions are estimates.</p>
+<p>Tap the food in your diary to correct a value. Changing the portion label alone doesn’t change the figures. Adjust <strong>Portions eaten</strong> to scale all four values. Blank protein, carbohydrate and fat fields on new foods count as zero.</p>
+</details>
+<details><summary>Can I reuse a favourite breakfast?</summary>
+<p>After logging it, tap the three dots beside <strong>Breakfast</strong> and choose <strong>Save as meal</strong>. On another day, open <strong>Saved meals</strong>, choose where to add the meal and tap its name. To save a single food, tap the heart on its portion screen.</p>
+</details>
+<details><summary>Why are my steps or workouts missing?</summary>
+<p>In <strong>Activity</strong>, select the right day. Tap <strong>Connect Apple Health</strong> if available and choose the data you want to share. If you’ve already connected, unlock your iPhone and tap <strong>Refresh</strong>.</p>
+<p>Check that the record appears in Apple Health and that <a href="https://support.apple.com/en-gb/104997">Fuelmark has permission to read it</a>. A manual step count takes priority for that day. Tap the step total and choose <strong>Remove manual count</strong> to show the Health figure again.</p>
+<p>Workouts appear on their start date. Fuelmark groups workouts of the same type that overlap almost completely. It lists manual workouts separately. Fuelmark keeps Apple Health readings on your iPhone and leaves them out of exported diaries.</p>
+</details>
+<details><summary>How do I log water or weight?</summary>
+<p>At the bottom of <strong>Diary</strong>, tap <strong>+250 ml</strong> or tap the water total to set an exact amount. To record weight, open <strong>Trends</strong>, choose a date and tap <strong>Log weight</strong>. Enter kilograms. The weight chart appears after two weigh-ins in the selected period.</p>
+</details>
+<details><summary>How are my averages calculated?</summary>
+<p><strong>Trends</strong> looks back 7, 30 or 90 days from the day you select. Food averages include only days with an entry. A day with one meal counts as a logged day.</p>
+</details>
+<details id="backup"><summary>How do I move my diary to another iPhone?</summary>
+<p>On the original phone, open Fuelmark’s <strong>Settings</strong>, choose <strong>Export backup</strong> and save the JSON file somewhere private. The file is unencrypted and includes your diary, goals, favourites and saved meals. Fuelmark excludes the diary folder from automatic device backups. Apple Health readings stay in Health.</p>
+<p>On the new phone, choose <strong>Settings</strong>, then <strong>Restore from file</strong>. Select the backup and check the number of days before confirming. <strong>Restoring replaces the current diary.</strong> Export anything you want to keep first. There is no automatic sync between phones.</p>
+</details>
+<details><summary>What if a backup won’t open?</summary>
+<p>Choose a complete Fuelmark JSON backup of 25 MB or less. If the diary is locked, keep the app installed, unlock the phone and reopen Fuelmark. If it still won’t open, contact support before deleting the app. Support has no copy of your diary.</p>
+</details>
+</section>
+<section>
+<h2>Food information</h2>
+<p class="note">The offline catalogue uses the <a href="https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid">UK CoFID 2021 tables</a>. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</p>
+<p class="note">Online product data comes from <a href="https://world.openfoodfacts.org/data">Open Food Facts contributors</a> under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database Licence</a>. Check the packaging for the current values and ingredients.</p>
+</section>
+</article>
+<aside aria-labelledby="contact" id="support">
+<h2 id="contact">Contact support</h2>
+<p>Describe the screen, what you tried and what happened. Include your iPhone model and iOS version if you know them.</p>
+<p>The contact form opens in Google Forms. Fuelmark’s publisher, Christian Curran, receives your request and can reply privately by email. Your message won’t appear on this website.</p>
+<a class="mail" href="https://docs.google.com/forms/d/e/1FAIpQLSf3rLjhvdlAQ41dGUM4nU1MuIPeHgU7XkccuxPwSL0uCN3A5Q/viewform"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.9"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>Open Google Form</a>
+<p class="note">Please leave out medical details, Apple Health readings, diary backups and screenshots that identify anyone.</p>
+<div class="rule"><h3>Privacy and permissions</h3><p>Learn what stays on your phone, how to manage Health and camera permissions, and how Google Forms and GitHub Pages handle information.</p><p><a href="./privacy.html">Read the privacy policy</a></p></div>
+</aside>
+</div>
+</main>
+<footer><span>Fuelmark for iPhone · Christian Curran · Updated <time datetime="2026-12-29">29 December 2026</time></span><a href="./privacy.html">Privacy policy</a></footer>
+</body>
+</html>
